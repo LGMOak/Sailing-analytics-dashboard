@@ -1,0 +1,16 @@
+# Secrets & environment
+.Renviron
+.Renviron.bak
+
+# R session & project caches
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+
+# Telemetry data, processed caches & Garmin exports
+data/
+processed_data/
+*.fit
+*.rds
+gear_data*.json

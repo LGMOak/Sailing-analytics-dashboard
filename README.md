@@ -65,7 +65,6 @@ shiny::runApp()
 
 ## Screenshots
 
-*(Add PNG screenshots of the Class Statistical Overview, Cross-Class Envelope, and Race Replay tabs in a `docs/` folder and update the image paths below)*
 
 ![Class Overview](docs/class_overview.png)
 ![Cross-Class Comparison](docs/cross_class_envelope.png)
